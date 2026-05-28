@@ -1,0 +1,49 @@
+.orders-page { padding-top: 90px; }
+.orders-container { max-width: 860px; margin: 0 auto; padding: 24px; }
+.orders-title { font-family: var(--font-display); font-size: 32px; font-weight: 900; margin-bottom: 24px; }
+.orders-title span { color: var(--text2); font-size: 22px; }
+
+.order-filters { display: flex; gap: 8px; margin-bottom: 28px; flex-wrap: wrap; }
+.order-filter-btn { background: var(--card); border: 1px solid var(--border); border-radius: 50px; padding: 10px 20px; font-family: var(--font-body); font-size: 14px; font-weight: 500; color: var(--text2); cursor: pointer; transition: all 0.2s; }
+.order-filter-btn:hover { border-color: rgba(255,69,0,0.3); color: var(--text); }
+.order-filter-btn.active { background: var(--primary); border-color: var(--primary); color: white; }
+
+.orders-list { display: flex; flex-direction: column; gap: 20px; }
+.order-card { border-radius: var(--radius-lg); padding: 24px; transition: all 0.3s; }
+.order-card:hover { border-color: rgba(255,69,0,0.2); }
+
+.order-card-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; }
+.order-id-text { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+.order-date { font-size: 13px; color: var(--text2); }
+.order-status-badge { display: flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 600; }
+
+.order-items-row { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+.order-thumb-wrap { position: relative; }
+.order-thumb { width: 52px; height: 52px; border-radius: 10px; object-fit: cover; border: 2px solid var(--border); }
+.thumb-qty { position: absolute; top: -6px; right: -6px; background: var(--primary); color: white; font-size: 10px; font-weight: 700; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.more-items { width: 52px; height: 52px; background: var(--dark3); border: 2px solid var(--border); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: var(--text2); }
+.order-item-names { font-size: 13px; color: var(--text2); flex: 1; min-width: 150px; }
+
+.order-card-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.order-meta { display: flex; align-items: center; gap: 16px; font-size: 13px; color: var(--text2); flex-wrap: wrap; }
+.order-meta strong { color: var(--text); }
+.order-meta span { display: flex; align-items: center; gap: 6px; }
+.order-actions { display: flex; gap: 8px; }
+.order-action-btn { background: var(--dark3); border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px; font-family: var(--font-body); font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; display: flex; align-items: center; gap: 6px; }
+.order-action-btn.rate { color: var(--accent); }
+.order-action-btn.rate:hover { border-color: rgba(255,179,0,0.4); background: rgba(255,179,0,0.1); }
+.order-action-btn.reorder { color: var(--primary); }
+.order-action-btn.reorder:hover { border-color: rgba(255,69,0,0.4); background: rgba(255,69,0,0.1); }
+
+.order-progress { display: flex; align-items: center; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); overflow-x: auto; }
+.op-step { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 80px; }
+.op-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--border); transition: background 0.3s; }
+.op-step.done .op-dot { background: var(--green); }
+.op-step span { font-size: 11px; color: var(--text3); text-align: center; white-space: nowrap; }
+.op-step.done span { color: var(--green); }
+.op-line { flex: 1; height: 2px; background: var(--border); min-width: 20px; margin-bottom: 16px; transition: background 0.3s; }
+.op-line.done { background: var(--green); }
+
+.empty-orders { text-align: center; padding: 60px 20px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.empty-orders h3 { font-family: var(--font-display); font-size: 24px; font-weight: 700; }
+.empty-orders p { color: var(--text2); }
